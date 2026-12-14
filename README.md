@@ -1,81 +1,100 @@
-📄 AI Resume & Cover Letter Generator
+# AI-Powered Resume & Cover Letter Generator
 
-An AI-powered web application that generates professional resumes and cover letters instantly.
-Built with Python and Streamlit, powered by the Mistral API, and supports PDF download.
+An intelligent web application built using Python, Streamlit, and Generative AI to simplify the process of creating professional resumes and personalized cover letters.
 
-🚀 Features
+## Overview
 
-✨ AI-generated resume and cover letter from user input
+The AI Resume & Cover Letter Generator is a web-based application designed to help users create structured, professional resumes and tailored cover letters with the assistance of Generative AI.
 
-⚡ Built with Python + Streamlit for quick deployment
+The application integrates the Mistral AI API to generate content based on user-provided information and uses PDF generation functionality to make the documents downloadable.
 
-🤖 Uses Mistral AI API for smart text generation
+## Features
 
-📂 Export results as a PDF file
+- **AI-Powered Resume Generation:** Generate professional resume content using Generative AI.
+- **Cover Letter Generation:** Create personalized cover letters.
+- **User-Friendly Interface:** Simple and interactive interface developed with Streamlit.
+- **PDF Export:** Download generated resumes and cover letters in PDF format.
+- **AI Integration:** Uses the Mistral AI API for intelligent text generation.
 
-🌐 Easy-to-use web interface
+## Tech Stack
 
-🛠 Tech Stack
+| Technology | Purpose |
+|---|---|
+| Python | Core application development |
+| Streamlit | Web application interface |
+| Mistral AI API | Generative AI integration |
+| FPDF | PDF document generation |
+| Streamlit Community Cloud | Application deployment |
 
-Python 3
+## Project Structure
 
-Streamlit (for hosting the web app)
+```text
+AI-Resume-and-Cover-Letter-Generator/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-Mistral API (AI model for text generation)
+*The structure may vary depending on the final implementation.*
 
-FPDF / ReportLab (to generate PDFs)
+## Getting Started
 
-📂 Project Structure
-├── app.py            # Main Streamlit app
-├── requirements.txt  # Dependencies
-├── utils/            # Helper functions (PDF generation, formatting)
-└── README.md         # Project documentation
+### 1. Clone the Repository
 
-⚙️ Installation & Setup
+```bash
+git clone <repository-url>
+```
 
-Clone the repository
+### 2. Navigate to the Project Directory
 
-git clone https://github.com/your-username/ai-resume-coverletter.git
-cd ai-resume-coverletter
+```bash
+cd AI-Resume-and-Cover-Letter-Generator
+```
 
+### 3. Install Dependencies
 
-Create a virtual environment & install dependencies
-
+```bash
 pip install -r requirements.txt
+```
 
+### 4. Configure API Key
 
-Add your Mistral API Key
-Create a .env file and add:
+Configure your Mistral AI API key securely using environment variables or Streamlit secrets.
 
-MISTRAL_API_KEY=your_api_key_here
+Never commit API keys or credentials to GitHub.
 
+### 5. Run the Application
 
-Run the Streamlit app
-
+```bash
 streamlit run app.py
+```
 
-📤 Usage
+## Learning Outcomes
 
-Open the app in your browser (http://localhost:8501)
+Through this project, I explored:
 
-Enter your details (name, skills, experience, job role)
+- Practical applications of Generative AI.
+- API integration with Python applications.
+- Prompt-based text generation.
+- Interactive web application development.
+- Automated PDF generation.
+- Application deployment using Streamlit Community Cloud.
 
-Click Generate → AI creates a resume and cover letter
+## Future Improvements
 
-Download as PDF with one click
+- Multiple resume templates.
+- Improved resume customization.
+- Job-description-based content tailoring.
+- Additional document formatting options.
 
+## Author
 
-📌 Future Improvements
+**Purti Ojha**
 
-🎨 Add multiple resume templates & designs
+Computer Science & Engineering
 
-🌍 Support for multiple languages
+---
 
-📊 AI-powered resume score/feedback
-
-☁ Deploy on Streamlit Cloud or HuggingFace Spaces
-
-👩‍💻 Author
-
-Purti Ojha
-Generative AI Project | Resume & Cover Letter Builder
+*Built with Python, Streamlit, and Generative AI.*
